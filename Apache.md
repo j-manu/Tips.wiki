@@ -1,9 +1,11 @@
 **X-Sendfile**
 
 https://tn123.org/mod_xsendfile/
+```bash
 apxs2 -cia mod_xsendfile.c
+```
 
-in virtualhost definition
+In virtualhost definition
 
 ```apache
 XSendFile on
