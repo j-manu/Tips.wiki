@@ -3,7 +3,7 @@ store tables in separate files. This setting will be applied only to databases *
 setting has been applied. So backup the database, drop database, add the setting, restart mysql server 
 and import backup to apply it to existing database
 
-```
+```mysql
 [mysqld]
 innodb_file_per_table
 ```
