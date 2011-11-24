@@ -10,7 +10,7 @@ sudo ipfw add 1 pipe 1 src-port 80
 # delete the pipe
 sudo ipfw delete 1 
 ```
-A bash script with configurable speed, port, delay for throttling - https://gist.github.com/1391176
+A bash script with configurable speed, port, delay for throttling -https://gist.github.com/1391179
 All these work only in bsd/osx 
 
 ***
