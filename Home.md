@@ -3,3 +3,11 @@
 [[monit]]
 
 [[bash]]
+
+[[postgres]]
+
+[[rails]]
+
+[[mysql]]
+
+[[osx]]
