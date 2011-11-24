@@ -10,8 +10,6 @@ RewriteCond %{SCRIPT_FILENAME} !503.html
 RewriteRule ^.*$ /503.html [L]
 ```
 
-***
-
 **Logrotate for rails**
 ```bash
 vi /etc/logrotate.d/app
