@@ -36,5 +36,8 @@ render :json => @exams # This will call the customized version (if exist) only i
 ```
 
 ```
-You can check for existence of certain mime types with Mime::Type.lookup_by_extension(:json). You can also iterate over all registered mime types by cycling through the constant like so Mime::EXTENSION_LOOKUP.each { |m| puts m}
+# Check for existence of a mime type
+Mime::Type.lookup_by_extension(:json)
+# Iterate over all registered mime types
+Mime::EXTENSION_LOOKUP.each { |m| puts m }
 ```
