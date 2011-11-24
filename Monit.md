@@ -12,6 +12,7 @@ $ env -i PATH=/bin:/usr/bin:/sbin:/usr/sbin /bin/sh
 ***
 
 **Monit state**
+```bash
 # Monit saves state and if a program fails too much
 # monit disables checking (depending on the config I think)
 # the problem is that the statefile persists across reboots
@@ -22,4 +23,5 @@ $ env -i PATH=/bin:/usr/bin:/sbin:/usr/sbin /bin/sh
 
 # and in your monit config
 # put 
-*set statefile  /tmp/monit.state*
+set statefile  /tmp/monit.state
+```
