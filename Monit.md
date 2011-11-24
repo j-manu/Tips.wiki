@@ -16,10 +16,8 @@ $ env -i PATH=/bin:/usr/bin:/sbin:/usr/sbin /bin/sh
 # Monit saves state and if a program fails too much
 # monit disables checking (depending on the config I think)
 # the problem is that the statefile persists across reboots
-# So
-
-# Edit /etc/init.d/monit
-# Remove  -s /var/lib/monit/monit.state from ARGS
+# So Edit /etc/init.d/monit and remove
+-s /var/lib/monit/monit.state from ARGS
 
 # and in your monit config
 # put 
