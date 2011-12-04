@@ -4,6 +4,9 @@
 # monit runs as superuser
 $ su user
 
+# if testing rvm make sure rvm is not loaded 
+# before doing this
+
 # the -i option ignores the inherited environment
 # this PATH is what monit supplies by default
 $ env -i PATH=/bin:/usr/bin:/sbin:/usr/sbin /bin/sh
