@@ -11,3 +11,18 @@ git reset --hard ORIG_HEAD
 #  make a local branch into a remote branch
 git push -u remote_name branch_name
 ```
+
+```
+# Reset to a desired commit
+
+# reset the index to the desired tree
+git reset 56e05fced
+
+# move the branch pointer back to the previous HEAD
+git reset --soft HEAD@{1}
+
+git commit -m "Revert to 56e05fced"
+
+# Update working copy to reflect the new commit
+git reset --hard
+```
