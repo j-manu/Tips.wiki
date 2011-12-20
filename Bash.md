@@ -53,3 +53,8 @@ cat a b b | sort | uniq -u > c
 # select 1000 random lines from a file
 awk 'BEGIN { srand() } { l[NR]=$0 } END { for(i=1;i<=1000;i++){print l[int(rand() * NR + 1)]; } }' 2011.csv
 ```
+
+```
+# erase a file even when it is being written into
+cat /dev/null > /var/app/logfile
+```
