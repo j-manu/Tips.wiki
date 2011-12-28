@@ -15,7 +15,7 @@ Use `ssh-copy-id` to install your public key in a remote machine's authorized_ke
 
 ***
 
-** SOCKS 5 Proxy **
+**SOCKS 5 Proxy**
 
 ```
 ssh -D 8080 -Nf  user@hostname
