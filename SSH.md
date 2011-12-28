@@ -14,3 +14,9 @@ ssh -t reachable_host ssh unreachable_host
 Use `ssh-copy-id` to install your public key in a remote machine's authorized_keys. Also takes care of the permissions of the remote user's .ssh and .ssh/authorized_keys.
 
 ***
+
+*** SOCKS 5 Proxy
+```
+ssh -D 8080 -Nf  user@hostname
+``` 
+Opens socks5 proxy in localhost on port 8080. Set SOCKS proxy in Firefox to use this. 
