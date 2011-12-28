@@ -1,4 +1,9 @@
 ```
+# Delete a branch from remote repo
+git remote prune :email
+```
+
+```
 # remove a deleted remote branch
 git remote prune origin
 ```
