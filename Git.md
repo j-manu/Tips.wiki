@@ -36,3 +36,12 @@ git commit -m "Revert to 56e05fced"
 # Update working copy to reflect the new commit
 git reset --hard
 ```
+
+***Searching History***
+```
+# search when the string changed in all history
+git log -S'checkURL'
+
+# search when the string changed in all history in a particular file
+git log -S'checkURL' -- app/models/user.rb
+```
