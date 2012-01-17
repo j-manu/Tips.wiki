@@ -16,6 +16,8 @@
 
 [[rails]]
 
+[[ruby]]
+
 [[ssh]]
 
 [[vim]]
