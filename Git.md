@@ -44,4 +44,7 @@ git log -S'checkURL'
 
 # search when the string changed in all history in a particular file
 git log -S'checkURL' -- app/models/user.rb
+
+# search git commit messages
+git log --grep='directory'
 ```
