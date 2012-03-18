@@ -2,6 +2,8 @@
 
 [[bash]]
 
+[[jenkins/janky/hubot]]
+
 [[gems]]
 
 [[git]]
