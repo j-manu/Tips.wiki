@@ -1,12 +1,15 @@
 **To disable host key checking**
+
 ```
 Host 192.168.0.*
    StrictHostKeyChecking no
    UserKnownHostsFile=/dev/null
 ```
+
 ***
 
 **To connect to a host unreachable from current network but reachable from reachable_host's network**
+
 ```
 ssh -t reachable_host ssh unreachable_host
 ```
