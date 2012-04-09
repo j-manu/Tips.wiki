@@ -40,6 +40,7 @@ git reset --hard
 ```
 
 ***Searching History***
+
 ```
 # search when the string changed in all history
 git log -S'checkURL'
