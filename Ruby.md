@@ -1,4 +1,5 @@
 **Find line number of method definition**
+
 ```ruby
 #1.9
 Rails.logger.method(:info).source_location
