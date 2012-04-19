@@ -1,4 +1,11 @@
 ```bash
+!!  # run last command
+!$  # pick last argument
+!*  # pick all arguments
+
+```
+
+```bash
 # extract only the filename without extension
 
 for i in *.xhtml
