@@ -9,8 +9,6 @@ m = 2.days.method(:ago)
 m.__file__
 m.__line__
 
-def w
-end
 ```
 
 **Benchmark**
