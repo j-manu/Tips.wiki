@@ -1,0 +1,18 @@
+#### Tools
+* rubyprof
+* minitest/benchmark 
+* perftools
+
+#### Tips
+* attr_reader faster than defining a method
+* proc.call slower than some_object.call because proc has to keep track of state it was in when it was created.
+* define_method slower than class_eval !!
+* methods which has an explicit block parameter slower than implicit methods
+
+```ruby
+def explicit &block
+end
+
+def implicit
+end
+``` 
