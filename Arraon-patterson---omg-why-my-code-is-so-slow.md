@@ -10,11 +10,10 @@
 * methods which has an explicit block parameter slower than implicit methods
 
 ```ruby
-
 def explicit &block
 end
 
 def implicit
+  yield
 end
-
 ``` 
