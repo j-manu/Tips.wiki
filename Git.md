@@ -51,3 +51,16 @@ git log -S'checkURL' -- app/models/user.rb
 # search git commit messages
 git log --grep='directory'
 ```
+
+```
+#tracking branches
+git checkout origin/frotz           -> detaches HEAD
+
+git checkout -b frotz origin/frotz  -> tracking
+
+git checkout -t origin/frotz        -> tracking
+
+git checkout frotz                  -> tracking
+
+git checkout -t frotz     -> fatal: Missing branch name
+```
