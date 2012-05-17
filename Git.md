@@ -5,23 +5,23 @@ git branch -d email
 
 ```
 # Delete a branch from remote repo
-git remote prune :email
+git push origin :email
 ```
 
 ```
-# remove a deleted remote branch
+# remove branches from local which were deleted in remote
 git remote prune origin
 ```
 
 ```
 # Undoing a merge
-git pull $REMOTE $BRANCH
-git reset --hard ORIG_HEAD
+git pull $REMOTE $BRANCH #merge
+git reset --hard ORIG_HEAD #undo
 ```
 
 ```
 #  make a local branch into a remote branch
-git push -u remote_name branch_name
+git push -u origin branch_name
 ```
 
 ```
@@ -63,4 +63,33 @@ git checkout -t origin/frotz        -> tracking
 git checkout frotz                  -> tracking
 
 git checkout -t frotz     -> fatal: Missing branch name
+```
+
+```
+# View all unpushed commits
+git log origin/master..HEAD
+```
+
+```
+#Find out which branch contains a change
+git branch --contains 50f3754
+```
+
+```
+#Find out if a change is part of a release
+git name-rev --name-only 50f3754
+# result tags/v2.3.8~6 the commit is 6 commits before v2.3.8 tag
+
+# Can also feed in from command line and can detect SHAs inside text
+echo text | git name-rev --stdin
+```
+
+```
+#Show branches, tags in git log
+git log --oneline --decorate
+```
+
+```
+#Diff by highlighting inline word changes
+git diff --word-diff
 ```
