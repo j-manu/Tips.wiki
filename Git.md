@@ -93,3 +93,13 @@ git log --oneline --decorate
 #Diff by highlighting inline word changes
 git diff --word-diff
 ```
+
+```
+# Pushing
+
+# push local mybranch into the master branch of staging remote
+git push staging-remote mybranch:master
+
+# if it needs to be automated set this config
+git config remote.[remoteName].push [localBranchName]:[remoteBranchName]
+```
