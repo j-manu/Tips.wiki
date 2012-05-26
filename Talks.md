@@ -1,3 +1,5 @@
+### Aaron Patterson   omg why my code is so slow
+
 #### Tools
 * rubyprof
 * minitest/benchmark 
@@ -17,3 +19,8 @@ def implicit
   yield
 end
 ```
+
+### Stack smashing - railsconf 2012
+
+* Use internal dns to failover master to slave for mysql and other processes
+* Modify capistrano to not recompile if assets haven't changed
