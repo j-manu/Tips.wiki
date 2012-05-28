@@ -1,3 +1,5 @@
+***
+
 ### Aaron Patterson   omg why my code is so slow
 
 #### Tools
@@ -19,6 +21,10 @@ def implicit
   yield
 end
 ```
+
+
+***
+
 
 ### Stack smashing - railsconf 2012
 
