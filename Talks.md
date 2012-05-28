@@ -1,5 +1,3 @@
-***
-
 ### Aaron Patterson   omg why my code is so slow
 
 #### Tools
