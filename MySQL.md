@@ -11,3 +11,12 @@ innodb_file_per_table
 Also to reclaim space from unwanted tables do
 _truncate table table_name; optimize table table_name_
 ***
+
+#### Delete duplicate rows
+```sql
+
+DELETE x 
+FROM user_reviews x
+ JOIN user_reviews z ON x.user_id = z.user_id AND x.movie_id = z.movie_id
+WHERE x.id < z.id
+```
