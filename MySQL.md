@@ -20,3 +20,8 @@ FROM user_reviews x
  JOIN user_reviews z ON x.user_id = z.user_id AND x.movie_id = z.movie_id
 WHERE x.id < z.id
 ```
+***
+Backup mysql 
+```sql
+mysqldump --add-drop-database --create-options --extended-insert -p --databases stats > stats.sql
+```
