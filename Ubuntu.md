@@ -1,4 +1,4 @@
-#### remove a service
+#### Remove a service
 ```bash
 # if managed by /etc/init.d/ scripts
 update-rc.d -f jenkins remove
