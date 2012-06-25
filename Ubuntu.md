@@ -7,7 +7,7 @@ update-rc.d -f jenkins remove
 
 ***
 
-#### Give preference to IPv4
+#### Give preference to IPv4 over IPv6
 ```
 # Uncomment this line in /etc/gai.conf
 precedence ::ffff:0:0/96 100
