@@ -25,3 +25,9 @@ Backup mysql
 ```sql
 mysqldump --add-drop-database --create-options --extended-insert -p --databases stats > stats.sql
 ```
+
+****
+#### Log queries to a file (until server restart)
+1. SET GLOBAL log_output = "FILE"; which may be set by default, I think.
+2. SET GLOBAL general_log_file = "/path/to/your/logfile.log"
+3. SET GLOBAL general_log = 'ON';
