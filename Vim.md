@@ -11,7 +11,7 @@
 Ctrl-D - Scroll down half a page
 Ctrl-U - Scroll Up half a page
 
-Ctrl-E - Scroll down full page
+Ctrl-F - Scroll down full page
 Ctrl-B - Scroll up full page
 
 CTRL-E/CTRL-Y - scroll window down/up without moving cursor
