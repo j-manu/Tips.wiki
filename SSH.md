@@ -22,5 +22,15 @@ Use `ssh-copy-id` to install your public key in a remote machine's authorized_ke
 
 ```
 ssh -D 8080 -Nf  user@hostname
-``` 
+```
 Opens socks5 proxy in localhost on port 8080. Set SOCKS proxy in Firefox to use this. 
+
+***
+
+**Running remote commands**
+```
+ssh -t manu "source /etc/profile; source ~/.bashrc; cd rails_root_dir; bundle exec rails c production"
+```
+This example opens a Rails console remotely to the machine with the ssh config specified.
+
+***
