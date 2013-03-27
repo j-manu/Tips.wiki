@@ -1,3 +1,9 @@
+**Copy public key to remote server**
+```
+cat ~/.ssh/id_dsa.pub | ssh user@hostname "cat - >> ~/.ssh/authorized_keys"
+```
+
+
 **To disable host key checking**
 
 ```
