@@ -66,9 +66,9 @@ awk 'BEGIN { srand() } { l[NR]=$0 } END { for(i=1;i<=1000;i++){print l[int(rand(
 cat /dev/null > /var/app/logfile
 ```
 
+From [http://stackoverflow.com/questions/392022/best-way-to-kill-all-child-processes](http://stackoverflow.com/questions/392022/best-way-to-kill-all-child-processes)
 ```
-# From [http://stackoverflow.com/questions/392022/best-way-to-kill-all-child-processes](http://stackoverflow.com/questions/392022/best-way-to-kill-all-child-processes)
-# Kill a process and its children
+ # Kill a process and its children
 # The parent PID is 27444
 # Get all the children PIDs using
 pstree -p 27444
@@ -79,6 +79,5 @@ ps ax -o  "%p %r %y %x %c " | grep 27444
 # kill the parent and children using
 kill -TERM -27343
 ```
-
 
 
