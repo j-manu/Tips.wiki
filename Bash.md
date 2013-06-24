@@ -67,7 +67,7 @@ cat /dev/null > /var/app/logfile
 ```
 
 ```
-# From http://stackoverflow.com/questions/392022/best-way-to-kill-all-child-processes
+# From [http://stackoverflow.com/questions/392022/best-way-to-kill-all-child-processes](http://stackoverflow.com/questions/392022/best-way-to-kill-all-child-processes)
 # Kill a process and its children
 # The parent PID is 27444
 # Get all the children PIDs using
@@ -78,7 +78,7 @@ ps ax -o  "%p %r %y %x %c " | grep 27444
 # Assume the process group number is 27343
 # kill the parent and children using
 kill -TERM -27343
-
+```
 
 
 
