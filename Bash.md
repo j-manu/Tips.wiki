@@ -65,3 +65,20 @@ awk 'BEGIN { srand() } { l[NR]=$0 } END { for(i=1;i<=1000;i++){print l[int(rand(
 # erase a file even when it is being written into
 cat /dev/null > /var/app/logfile
 ```
+
+```
+# From http://stackoverflow.com/questions/392022/best-way-to-kill-all-child-processes
+# Kill a process and its children
+# The parent PID is 27444
+# Get all the children PIDs using
+pstree -p 27444
+# Find the process group using 
+ps ax -o  "%p %r %y %x %c " | grep 27444
+# The number after PID is the process group number. Verify using a child PID.
+# Assume the process group number is 27343
+# kill the parent and children using
+kill -TERM -27343
+
+
+
+
