@@ -68,7 +68,7 @@ cat /dev/null > /var/app/logfile
 
 From [http://stackoverflow.com/questions/392022/best-way-to-kill-all-child-processes](http://stackoverflow.com/questions/392022/best-way-to-kill-all-child-processes)
 ```
- # Kill a process and its children
+# Kill a process and its children
 # The parent PID is 27444
 # Get all the children PIDs using
 pstree -p 27444
