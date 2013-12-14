@@ -113,3 +113,34 @@ unset FTP_PASSWORD
 
 exit 0
 ```
+
+```bash
+# conf/duplicity-include-filelist.conf
+/var/lib/mysql
+/opt/nginx/conf
+```
+
+
+***
+Mysql backup script - http://sourceforge.net/projects/automysqlbackup/
+Enable latest
+
+***
+
+```bash
+# rsync incremental backup
+!/bin/sh
+for BDIR in var etc home root usr
+do
+BACKUPDIR=$BDIR-`date +%A`
+OPTS="--force --ignore-errors --delete-excluded --exclude-from=/root/backup_excludes --delete --backup --backup-dir=/storage/sys_files/incremental_backup/$BACKUPDIR -av"
+
+export PATH=$PATH:/bin:/usr/bin:/usr/local/bin
+
+# the following line clears the last weeks incremental directory
+rm -rf /storage/sys_files/incremental_backup/$BACKUPDIR
+
+# now the actual transfer
+rsync $OPTS /$BDIR /storage/sys_files/backups/
+done
+```
