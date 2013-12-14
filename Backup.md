@@ -123,7 +123,8 @@ exit 0
 
 ***
 Mysql backup script - http://sourceforge.net/projects/automysqlbackup/
-Enable latest
+
+Enable latest setting
 
 ***
 
