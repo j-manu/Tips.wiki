@@ -80,4 +80,7 @@ ps ax -o  "%p %r %y %x %c " | grep 27444
 kill -TERM -27343
 ```
 
-
+```
+# rename all files to lowercase
+ls | while read file;do mv $file `echo $file | sed 's/.*/\L&/'`; done
+```
