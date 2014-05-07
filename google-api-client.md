@@ -16,4 +16,6 @@ end
 
 ** Analytics Service Account**
 
+```
 The service account email needs to be added as a user in Google Analytics. Without it API calls will fail with "insufficient scope" or similar
+```
