@@ -15,3 +15,10 @@ All these work only in bsd/osx
 
 ***
 
+**Flush DNS Cache**
+
+```bash
+sudo killall -HUP mDNSResponder
+```
+
+***
