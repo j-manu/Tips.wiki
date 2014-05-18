@@ -22,3 +22,10 @@ sudo killall -HUP mDNSResponder
 ```
 
 ***
+
+**House Keeping**
+
+```
+# disable the creation of .DS_Store files on network volumes
+defaults write com.apple.desktopservices DSDontWriteNetworkStores true
+```
