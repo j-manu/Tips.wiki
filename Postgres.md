@@ -1,3 +1,9 @@
+Installing Postgres on Ubuntu
+
+`apt-get install postgres postgres-server-dev-all postgres-contrib`
+
+***
+
 When doing the post-install setup of postgresql default database using initdb in OS X, you may hit this error:
 
 _FATAL:  could not create shared memory segment: Cannot allocate memory_

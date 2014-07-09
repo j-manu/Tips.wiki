@@ -26,7 +26,7 @@ vi /etc/logrotate.d/app
 }
 ```
 
-```
+```ruby
 #Customize json output like this:
 def to_json(options = {}) 
   Exam.include_root_in_json = false
@@ -36,9 +36,20 @@ end
 render :json => @exams # This will call the customized version (if exist) only if the @exams is an Array. Not an ActiveRecord::Relation
 ```
 
-```
+```ruby
 # Check for existence of a mime type
 Mime::Type.lookup_by_extension(:json)
 # Iterate over all registered mime types
 Mime::EXTENSION_LOOKUP.each { |m| puts m }
+```
+
+**Trace SQL calls**
+
+```ruby
+ActiveSupport::Notifications.subscribe("sql.active_record") do |_, _, _, _, details|
+  if ENV['SQL_DEBUG'].present? && details[:sql] =~ /UPDATE/
+    Rails.logger.info caller.join("\n")
+    Rails.logger.info "*" * 50
+  end
+end
 ```
