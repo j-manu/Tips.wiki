@@ -1,13 +1,13 @@
 ***Installing Postgres on Ubuntu***
 
 ```
-`apt-get install postgres postgres-server-dev-all postgres-contrib`
+apt-get install postgres postgres-server-dev-all postgres-contrib
 
 # Edit pg_hba.conf to make postgres use password authentication
 # Change
-`local   all             postgres                                peer`
+local   all             postgres                                peer
 # to
-`local   all             postgres                                md5`
+local   all             postgres                                md5
 
 ```
 
