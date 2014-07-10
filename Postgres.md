@@ -1,9 +1,18 @@
-Installing Postgres on Ubuntu
+***Installing Postgres on Ubuntu***
 
+```
 `apt-get install postgres postgres-server-dev-all postgres-contrib`
 
-***
+# Edit pg_hba.conf to make postgres use password authentication
+# Change
+`local   all             postgres                                peer`
+# to
+`local   all             postgres                                md5`
 
+```
+
+***OS X***
+```
 When doing the post-install setup of postgresql default database using initdb in OS X, you may hit this error:
 
 _FATAL:  could not create shared memory segment: Cannot allocate memory_
@@ -22,11 +31,4 @@ _kern.sysv.shmall=65536_
 _kern.sysv.shmmax=16777216_
 
 (Create this file if it doesn't already exist – it doesn't on fresh Leopard installs.)
-
-***
-
-installing the pg gem in snow leopard
-
-```bash
-sudo env ARCHFLAGS="-arch x86_64" gem install pg -- --with-pg-include=/usr/local/pgsql/include --with-pg-lib=/usr/local/pgsql/lib
 ```
